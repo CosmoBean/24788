@@ -1,0 +1,6 @@
+optimizer_name: Adam
+optimizer_config: {lr: 0.001}
+lr_scheduler_name: ReduceLROnPlateau
+lr_scheduler_config: {factor: 0.5, patience: 10}
+batch_size: 64
+n_epochs: 200
